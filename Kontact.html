@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WOYAM</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Roboto', sans-serif;
+            font-size: 16px;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f9f9f9;
+        }
+
+        .header {
+            background-color: #2c3e50;
+            color: white;
+            padding: 15px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 3px solid #3498db;
+        }
+
+        .header__logo {
+            height: 60px;
+            border-radius: 5px;
+        }
+
+        .nav {
+            display: flex;
+        }
+
+        .nav__list {
+            display: flex;
+            list-style: none;
+        }
+
+        .nav__item {
+            margin-left: 20px;
+        }
+
+        .nav__link {
+            color: white;
+            text-decoration: none;
+            padding: 8px 15px;
+            border-radius: 4px;
+            transition: all 0.3s ease;
+            margin: 0 5px;
+        }
+
+        .nav__link:hover {
+            background-color: #3498db;
+            transform: translateY(-2px);
+        }
+
+        .feedback-page {
+            padding: 40px 20px;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .feedback__title {
+            color: #2c3e50;
+            font-size: 32px;
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .feedback-form {
+            background: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .feedback-form__group {
+            margin-bottom: 20px;
+        }
+
+        .feedback-form__label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 500;
+            color: #2c3e50;
+        }
+
+        .feedback-form__input,
+        .feedback-form__select,
+        .feedback-form__textarea {
+            width: 100%;
+            padding: 12px 15px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            font-family: inherit;
+            font-size: 16px;
+            transition: border-color 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .feedback-form__input:focus,
+        .feedback-form__select:focus,
+        .feedback-form__textarea:focus {
+            outline: none;
+            border-color: #3498db;
+            box-shadow: 0 0 0 2px rgba(52, 152, 219, 0.2);
+        }
+
+        .feedback-form__textarea {
+            min-height: 150px;
+            resize: vertical;
+        }
+
+        .feedback-form__submit {
+            background-color: #3498db;
+            color: white;
+            border: none;
+            padding: 14px 25px;
+            font-size: 16px;
+            border-radius: 4px;
+            cursor: pointer;
+            width: 100%;
+            transition: all 0.3s ease;
+            font-weight: bold;
+        }
+
+        .feedback-form__submit:hover {
+            background-color: #2980b9;
+            transform: scale(1.03);
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+
+        .footer {
+            background-color: #34495e;
+            color: white;
+            text-align: center;
+            padding: 25px 20px;
+            margin-top: 40px;
+            border-top: 3px solid #3498db;
+        }
+
+        .footer__contact {
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+        .footer__copyright {
+            color: #929292;
+            margin-bottom: 15px;
+        }
+
+        .footer__social {
+            color: #7f8c8d;
+        }
+
+        .footer__link {
+            color: #3498db;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .footer__link:hover {
+            color: #1abc9c;
+        }
+
+        @media (max-width: 768px) {
+            .feedback-page {
+                padding: 20px 15px;
+            }
+
+            .feedback-form {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header class="header">
+        <img
+            src="https://yt3.googleusercontent.com/XiyFBxWV6il_FUQXDEvFnb3---sew_TXZyghd2522QU8jxtet01Nf9gUnPHHObtFEv3Fv_jUaw=s900-c-k-c0x00ffffff-no-rj"
+            alt="Логотип"
+            class="header__logo"
+        >
+
+        <nav class="nav">
+            <ul class="nav__list">
+                <li class="nav__item"><a href="ind4.html" class="nav__link">Главная</a></li>
+                <li class="nav__item"><a href="ind4_katalog.html" class="nav__link">Каталог</a></li>
+                <li class="nav__item"><a href="#" class="nav__link">О нас</a></li>
+                <li class="nav__item"><a href="Kontact.html" class="nav__link">Контакты</a></li>
+                <li class="nav__item"><a href="#" class="nav__link">Корзина</a></li>
+                <li class="nav__item"><a href="info.html" class="nav__link">Доставка</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="feedback-page">
+        <h1 class="feedback__title">Обратная связь</h1>
+
+        <form class="feedback-form" method="POST" action="#">
+            <div class="feedback-form__group">
+                <label for="name" class="feedback-form__label">Имя</label>
+                <input
+                    type="text"
+            id="name"
+            name="name"
+            required
+            class="feedback-form__input"
+            placeholder="Введите ваше имя"
+                >
+            </div>
+
+            <div class="feedback-form__group">
+                <label for="email" class="feedback-form__label">Email</label>
+                <input
+            type="email"
+            id="email"
+            name="email"
+            required
+            class="feedback-form__input"
+            placeholder="example@mail.com"
+                >
+            </div>
+
+            <div class="feedback-form__group">
+                <label for="subject" class="feedback-form__label">Тема сообщения</label>
+                <select id="subject" name="subject" class="feedback-form__select">
+                <option value="question">Вопрос по товару</option>
+                <option value="complaint">Жалоба</option>
+                <option value="suggestion">Предложение</option>
+                <option value="cooperation">Сотрудничество</option>
+                <option value="other">Другое</option>
+            </select>
+        </div>
+
+        <div class="feedback-form__group">
+            <label for="message" class="feedback-form__label">Сообщение</label>
+            <textarea
+                id="message"
+                name="message"
+                required
+                class="feedback-form__textarea"
+                placeholder="Опишите ваш вопрос или предложение подробно..."
+            >
+            </textarea>
+        </div>
+
+        <button type="submit" class="feedback-form__submit">Отправить</button>
+    </form>
+</main>
+
+<footer class="footer">
+    <div class="footer__contact">Контакты: +7 (999) 123-45-67, info@woyam.ru</div>
+    <div class="footer__copyright">© 2024 WOYAM. Все права защищены.</div>
+    <div class="footer__social">
+        Подписывайтесь на нас в социальных сетях:
+        <a href="#" class="footer__link">VK</a> |
+        <a href="#" class="footer__link">Telegram</a> |
+        <a href="#" class="footer__link">YouTube</a>
+    </div>
+</footer>
+</body>
+</html>
